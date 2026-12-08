@@ -1,0 +1,6 @@
+{
+  "name": "NEGM BATTLE",
+  "description": "3D Tactical Battle Royale & Offline Wi-Fi LAN Multiplayer Game for Android",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

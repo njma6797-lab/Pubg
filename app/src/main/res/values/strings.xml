@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NEGM BATTLE</string>
+    <string name="tagline_tactical">3D TACTICAL BATTLE ROYALE</string>
+    <string name="cd_splash_art">NEGM BATTLE Tactical Key Art</string>
+    <string name="cd_map_banner">NEGM Island Tactical Map Overview</string>
+    <string name="cd_app_emblem">NEGM BATTLE Crest Emblem</string>
+</resources>
